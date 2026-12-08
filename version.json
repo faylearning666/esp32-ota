@@ -2,5 +2,5 @@
     "update": true,
     "version": "1.0.0",
     "build": 100,
-    "url": "https://raw.githubusercontent.com/faylearning666/esp32-ota/main/firmwares/firmware_v1.0.0.bin"
+    "url": "https://raw.githubusercontent.com/faylearning666/esp32-ota/main/firmwares/firmware_v1.0.0.ino.bin"
 }
