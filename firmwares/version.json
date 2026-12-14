@@ -1,0 +1,7 @@
+{
+  "version": "1.0.1",
+  "build": 101,
+  "url": "https://raw.githubusercontent.com/USER_GITHUB/NAMA_REPO/main/firmware/ESP32_GitHub_OTA_v1.0.1.bin",
+  "sha256": "GANTI_DENGAN_SHA256_64_KARAKTER_HEKSADESIMAL",
+  "size": 123456
+}
