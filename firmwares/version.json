@@ -2,6 +2,6 @@
   "version": "1.0.1",
   "build": 101,
   "url": "https://raw.githubusercontent.com/faylearning666/esp32-ota/main/firmwares/ESP32_GitHub_OTA_v1.0.1.bin",
-  "sha256": "3529bcc980c8038ecdca2a5c8a6558a31462119bf8e43c1524ffe19462204833",
-  "size": 1047040
+  "sha256": "92655e050fba8a4ee1e50c96afa23abd18df551bf6439a009dfc47c40d0c5c0c",
+  "size": 1052944
 }
