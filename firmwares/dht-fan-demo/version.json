@@ -1,0 +1,7 @@
+{
+    "version": "1.2.0",
+    "build": 120,
+    "url": "https://raw.githubusercontent.com/faylearning666/esp32-ota/main/firmwares/dht-fan-demo/Project2_DHT_Fan_OTA_v1.2.0.bin",
+    "sha256": "ef5517ffc52ca4e0d1193534dc84c172190c7cc714f6b350431967cdbadca89a",
+    "size": 1057952
+}
